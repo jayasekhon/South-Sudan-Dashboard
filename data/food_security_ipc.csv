@@ -1,71 +1,211 @@
 Date of analysis,Country,Total country population,Level 1,Validity period,From,To,Phase,Number,Percentage
-Mar 2026,SSD,14203031,Unity,second projection,2026-04-01,2026-07-31,all,1266751,1.0
-Mar 2026,SSD,14203031,Unity,second projection,2026-04-01,2026-07-31,3+,841523,0.66
-Mar 2026,SSD,14203031,Unity,second projection,2026-04-01,2026-07-31,1,116716,0.09
-Mar 2026,SSD,14203031,Unity,second projection,2026-04-01,2026-07-31,2,308512,0.24
-Mar 2026,SSD,14203031,Unity,second projection,2026-04-01,2026-07-31,3,586638,0.46
-Mar 2026,SSD,14203031,Unity,second projection,2026-04-01,2026-07-31,4,254885,0.2
-Mar 2026,SSD,14203031,Unity,second projection,2026-04-01,2026-07-31,5,0,0.0
-Mar 2026,SSD,14203031,Jonglei,second projection,2026-04-01,2026-07-31,all,2187359,1.0
-Mar 2026,SSD,14203031,Jonglei,second projection,2026-04-01,2026-07-31,3+,1410557,0.64
-Mar 2026,SSD,14203031,Jonglei,second projection,2026-04-01,2026-07-31,1,303548,0.14
-Mar 2026,SSD,14203031,Jonglei,second projection,2026-04-01,2026-07-31,2,473256,0.22
-Mar 2026,SSD,14203031,Jonglei,second projection,2026-04-01,2026-07-31,3,727656,0.33
-Mar 2026,SSD,14203031,Jonglei,second projection,2026-04-01,2026-07-31,4,633735,0.29
-Mar 2026,SSD,14203031,Jonglei,second projection,2026-04-01,2026-07-31,5,49166,0.02
-Mar 2026,SSD,14203031,Eastern Equatoria,second projection,2026-04-01,2026-07-31,all,1218368,1.0
-Mar 2026,SSD,14203031,Eastern Equatoria,second projection,2026-04-01,2026-07-31,3+,521055,0.43
-Mar 2026,SSD,14203031,Eastern Equatoria,second projection,2026-04-01,2026-07-31,1,327084,0.27
-Mar 2026,SSD,14203031,Eastern Equatoria,second projection,2026-04-01,2026-07-31,2,370230,0.3
-Mar 2026,SSD,14203031,Eastern Equatoria,second projection,2026-04-01,2026-07-31,3,367462,0.3
-Mar 2026,SSD,14203031,Eastern Equatoria,second projection,2026-04-01,2026-07-31,4,153593,0.13
-Mar 2026,SSD,14203031,Eastern Equatoria,second projection,2026-04-01,2026-07-31,5,0,0.0
-Mar 2026,SSD,14203031,Lakes,second projection,2026-04-01,2026-07-31,all,1286922,1.0
-Mar 2026,SSD,14203031,Lakes,second projection,2026-04-01,2026-07-31,3+,657841,0.51
-Mar 2026,SSD,14203031,Lakes,second projection,2026-04-01,2026-07-31,1,210253,0.16
-Mar 2026,SSD,14203031,Lakes,second projection,2026-04-01,2026-07-31,2,418833,0.33
-Mar 2026,SSD,14203031,Lakes,second projection,2026-04-01,2026-07-31,3,474328,0.37
-Mar 2026,SSD,14203031,Lakes,second projection,2026-04-01,2026-07-31,4,183513,0.14
-Mar 2026,SSD,14203031,Lakes,second projection,2026-04-01,2026-07-31,5,0,0.0
-Mar 2026,SSD,14203031,Western Equatoria,second projection,2026-04-01,2026-07-31,all,1026173,1.0
-Mar 2026,SSD,14203031,Western Equatoria,second projection,2026-04-01,2026-07-31,3+,302812,0.29
-Mar 2026,SSD,14203031,Western Equatoria,second projection,2026-04-01,2026-07-31,1,336098,0.33
-Mar 2026,SSD,14203031,Western Equatoria,second projection,2026-04-01,2026-07-31,2,387264,0.38
-Mar 2026,SSD,14203031,Western Equatoria,second projection,2026-04-01,2026-07-31,3,230050,0.22
-Mar 2026,SSD,14203031,Western Equatoria,second projection,2026-04-01,2026-07-31,4,72762,0.07
-Mar 2026,SSD,14203031,Western Equatoria,second projection,2026-04-01,2026-07-31,5,0,0.0
-Mar 2026,SSD,14203031,Upper Nile,second projection,2026-04-01,2026-07-31,all,2224708,1.0
-Mar 2026,SSD,14203031,Upper Nile,second projection,2026-04-01,2026-07-31,3+,1473959,0.66
-Mar 2026,SSD,14203031,Upper Nile,second projection,2026-04-01,2026-07-31,1,272311,0.12
-Mar 2026,SSD,14203031,Upper Nile,second projection,2026-04-01,2026-07-31,2,478443,0.22
-Mar 2026,SSD,14203031,Upper Nile,second projection,2026-04-01,2026-07-31,3,937781,0.42
-Mar 2026,SSD,14203031,Upper Nile,second projection,2026-04-01,2026-07-31,4,512038,0.23
-Mar 2026,SSD,14203031,Upper Nile,second projection,2026-04-01,2026-07-31,5,24140,0.01
-Mar 2026,SSD,14203031,Northern Bahr El Ghazal,second projection,2026-04-01,2026-07-31,all,1103829,1.0
-Mar 2026,SSD,14203031,Northern Bahr El Ghazal,second projection,2026-04-01,2026-07-31,3+,662293,0.6
-Mar 2026,SSD,14203031,Northern Bahr El Ghazal,second projection,2026-04-01,2026-07-31,1,115123,0.1
-Mar 2026,SSD,14203031,Northern Bahr El Ghazal,second projection,2026-04-01,2026-07-31,2,326414,0.3
-Mar 2026,SSD,14203031,Northern Bahr El Ghazal,second projection,2026-04-01,2026-07-31,3,441531,0.4
-Mar 2026,SSD,14203031,Northern Bahr El Ghazal,second projection,2026-04-01,2026-07-31,4,220762,0.2
-Mar 2026,SSD,14203031,Northern Bahr El Ghazal,second projection,2026-04-01,2026-07-31,5,0,0.0
-Mar 2026,SSD,14203031,Warrap,second projection,2026-04-01,2026-07-31,all,1401874,1.0
-Mar 2026,SSD,14203031,Warrap,second projection,2026-04-01,2026-07-31,3+,735664,0.52
-Mar 2026,SSD,14203031,Warrap,second projection,2026-04-01,2026-07-31,1,245495,0.18
-Mar 2026,SSD,14203031,Warrap,second projection,2026-04-01,2026-07-31,2,420717,0.3
-Mar 2026,SSD,14203031,Warrap,second projection,2026-04-01,2026-07-31,3,476479,0.34
-Mar 2026,SSD,14203031,Warrap,second projection,2026-04-01,2026-07-31,4,259185,0.18
-Mar 2026,SSD,14203031,Warrap,second projection,2026-04-01,2026-07-31,5,0,0.0
-Mar 2026,SSD,14203031,Central Equatoria,second projection,2026-04-01,2026-07-31,all,1740513,1.0
-Mar 2026,SSD,14203031,Central Equatoria,second projection,2026-04-01,2026-07-31,3+,935412,0.54
-Mar 2026,SSD,14203031,Central Equatoria,second projection,2026-04-01,2026-07-31,1,258382,0.15
-Mar 2026,SSD,14203031,Central Equatoria,second projection,2026-04-01,2026-07-31,2,546719,0.31
-Mar 2026,SSD,14203031,Central Equatoria,second projection,2026-04-01,2026-07-31,3,795931,0.46
-Mar 2026,SSD,14203031,Central Equatoria,second projection,2026-04-01,2026-07-31,4,139481,0.08
-Mar 2026,SSD,14203031,Central Equatoria,second projection,2026-04-01,2026-07-31,5,0,0.0
-Mar 2026,SSD,14203031,Western Bahr El Ghazal,second projection,2026-04-01,2026-07-31,all,746534,1.0
-Mar 2026,SSD,14203031,Western Bahr El Ghazal,second projection,2026-04-01,2026-07-31,3+,293642,0.39
-Mar 2026,SSD,14203031,Western Bahr El Ghazal,second projection,2026-04-01,2026-07-31,1,149307,0.2
-Mar 2026,SSD,14203031,Western Bahr El Ghazal,second projection,2026-04-01,2026-07-31,2,303585,0.41
-Mar 2026,SSD,14203031,Western Bahr El Ghazal,second projection,2026-04-01,2026-07-31,3,238303,0.32
-Mar 2026,SSD,14203031,Western Bahr El Ghazal,second projection,2026-04-01,2026-07-31,4,55339,0.07
-Mar 2026,SSD,14203031,Western Bahr El Ghazal,second projection,2026-04-01,2026-07-31,5,0,0.0
+Oct 2026,SSD,15092371,Jonglei,current,2026-09-01,2026-11-30,all,2314484,1.0
+Oct 2026,SSD,15092371,Jonglei,current,2026-09-01,2026-11-30,3+,1327055,0.57
+Oct 2026,SSD,15092371,Jonglei,current,2026-09-01,2026-11-30,1,363030,0.16
+Oct 2026,SSD,15092371,Jonglei,current,2026-09-01,2026-11-30,2,624401,0.27
+Oct 2026,SSD,15092371,Jonglei,current,2026-09-01,2026-11-30,3,726967,0.31
+Oct 2026,SSD,15092371,Jonglei,current,2026-09-01,2026-11-30,4,534401,0.23
+Oct 2026,SSD,15092371,Jonglei,current,2026-09-01,2026-11-30,5,65687,0.03
+Oct 2026,SSD,15092371,Jonglei,first projection,2026-12-01,2027-03-31,all,2314484,1.0
+Oct 2026,SSD,15092371,Jonglei,first projection,2026-12-01,2027-03-31,3+,1435580,0.63
+Oct 2026,SSD,15092371,Jonglei,first projection,2026-12-01,2027-03-31,1,285452,0.12
+Oct 2026,SSD,15092371,Jonglei,first projection,2026-12-01,2027-03-31,2,593458,0.26
+Oct 2026,SSD,15092371,Jonglei,first projection,2026-12-01,2027-03-31,3,735550,0.32
+Oct 2026,SSD,15092371,Jonglei,first projection,2026-12-01,2027-03-31,4,570857,0.25
+Oct 2026,SSD,15092371,Jonglei,first projection,2026-12-01,2027-03-31,5,129173,0.06
+Oct 2026,SSD,15092371,Jonglei,second projection,2027-04-01,2027-07-31,all,2314484,1.0
+Oct 2026,SSD,15092371,Jonglei,second projection,2027-04-01,2027-07-31,3+,1545221,0.66
+Oct 2026,SSD,15092371,Jonglei,second projection,2027-04-01,2027-07-31,1,193359,0.08
+Oct 2026,SSD,15092371,Jonglei,second projection,2027-04-01,2027-07-31,2,575905,0.25
+Oct 2026,SSD,15092371,Jonglei,second projection,2027-04-01,2027-07-31,3,797548,0.34
+Oct 2026,SSD,15092371,Jonglei,second projection,2027-04-01,2027-07-31,4,624896,0.27
+Oct 2026,SSD,15092371,Jonglei,second projection,2027-04-01,2027-07-31,5,122777,0.05
+Oct 2026,SSD,15092371,Upper Nile,current,2026-09-01,2026-11-30,all,2395092,1.0
+Oct 2026,SSD,15092371,Upper Nile,current,2026-09-01,2026-11-30,3+,1329335,0.56
+Oct 2026,SSD,15092371,Upper Nile,current,2026-09-01,2026-11-30,1,370047,0.15
+Oct 2026,SSD,15092371,Upper Nile,current,2026-09-01,2026-11-30,2,695713,0.29
+Oct 2026,SSD,15092371,Upper Nile,current,2026-09-01,2026-11-30,3,947545,0.4
+Oct 2026,SSD,15092371,Upper Nile,current,2026-09-01,2026-11-30,4,363212,0.15
+Oct 2026,SSD,15092371,Upper Nile,current,2026-09-01,2026-11-30,5,18578,0.01
+Oct 2026,SSD,15092371,Upper Nile,first projection,2026-12-01,2027-03-31,all,2395092,1.0
+Oct 2026,SSD,15092371,Upper Nile,first projection,2026-12-01,2027-03-31,3+,1273945,0.53
+Oct 2026,SSD,15092371,Upper Nile,first projection,2026-12-01,2027-03-31,1,387782,0.16
+Oct 2026,SSD,15092371,Upper Nile,first projection,2026-12-01,2027-03-31,2,733364,0.31
+Oct 2026,SSD,15092371,Upper Nile,first projection,2026-12-01,2027-03-31,3,897749,0.37
+Oct 2026,SSD,15092371,Upper Nile,first projection,2026-12-01,2027-03-31,4,358294,0.15
+Oct 2026,SSD,15092371,Upper Nile,first projection,2026-12-01,2027-03-31,5,17902,0.01
+Oct 2026,SSD,15092371,Upper Nile,second projection,2027-04-01,2027-07-31,all,2395092,1.0
+Oct 2026,SSD,15092371,Upper Nile,second projection,2027-04-01,2027-07-31,3+,1543113,0.65
+Oct 2026,SSD,15092371,Upper Nile,second projection,2027-04-01,2027-07-31,1,277598,0.12
+Oct 2026,SSD,15092371,Upper Nile,second projection,2027-04-01,2027-07-31,2,574378,0.24
+Oct 2026,SSD,15092371,Upper Nile,second projection,2027-04-01,2027-07-31,3,983498,0.41
+Oct 2026,SSD,15092371,Upper Nile,second projection,2027-04-01,2027-07-31,4,520614,0.22
+Oct 2026,SSD,15092371,Upper Nile,second projection,2027-04-01,2027-07-31,5,39001,0.02
+Oct 2026,SSD,15092371,Unity,current,2026-09-01,2026-11-30,all,1336400,1.0
+Oct 2026,SSD,15092371,Unity,current,2026-09-01,2026-11-30,3+,698999,0.53
+Oct 2026,SSD,15092371,Unity,current,2026-09-01,2026-11-30,1,206894,0.15
+Oct 2026,SSD,15092371,Unity,current,2026-09-01,2026-11-30,2,430507,0.32
+Oct 2026,SSD,15092371,Unity,current,2026-09-01,2026-11-30,3,545012,0.41
+Oct 2026,SSD,15092371,Unity,current,2026-09-01,2026-11-30,4,153987,0.12
+Oct 2026,SSD,15092371,Unity,current,2026-09-01,2026-11-30,5,0,0.0
+Oct 2026,SSD,15092371,Unity,first projection,2026-12-01,2027-03-31,all,1336400,1.0
+Oct 2026,SSD,15092371,Unity,first projection,2026-12-01,2027-03-31,3+,800652,0.59
+Oct 2026,SSD,15092371,Unity,first projection,2026-12-01,2027-03-31,1,150115,0.11
+Oct 2026,SSD,15092371,Unity,first projection,2026-12-01,2027-03-31,2,385637,0.29
+Oct 2026,SSD,15092371,Unity,first projection,2026-12-01,2027-03-31,3,580794,0.43
+Oct 2026,SSD,15092371,Unity,first projection,2026-12-01,2027-03-31,4,214897,0.16
+Oct 2026,SSD,15092371,Unity,first projection,2026-12-01,2027-03-31,5,4961,0.0
+Oct 2026,SSD,15092371,Unity,second projection,2027-04-01,2027-07-31,all,1336400,1.0
+Oct 2026,SSD,15092371,Unity,second projection,2027-04-01,2027-07-31,3+,925540,0.69
+Oct 2026,SSD,15092371,Unity,second projection,2027-04-01,2027-07-31,1,90965,0.07
+Oct 2026,SSD,15092371,Unity,second projection,2027-04-01,2027-07-31,2,319898,0.24
+Oct 2026,SSD,15092371,Unity,second projection,2027-04-01,2027-07-31,3,640604,0.48
+Oct 2026,SSD,15092371,Unity,second projection,2027-04-01,2027-07-31,4,284936,0.21
+Oct 2026,SSD,15092371,Unity,second projection,2027-04-01,2027-07-31,5,0,0.0
+Oct 2026,SSD,15092371,Western Equatoria,current,2026-09-01,2026-11-30,all,1062350,1.0
+Oct 2026,SSD,15092371,Western Equatoria,current,2026-09-01,2026-11-30,3+,201542,0.18
+Oct 2026,SSD,15092371,Western Equatoria,current,2026-09-01,2026-11-30,1,452815,0.43
+Oct 2026,SSD,15092371,Western Equatoria,current,2026-09-01,2026-11-30,2,407994,0.38
+Oct 2026,SSD,15092371,Western Equatoria,current,2026-09-01,2026-11-30,3,175204,0.16
+Oct 2026,SSD,15092371,Western Equatoria,current,2026-09-01,2026-11-30,4,26338,0.02
+Oct 2026,SSD,15092371,Western Equatoria,current,2026-09-01,2026-11-30,5,0,0.0
+Oct 2026,SSD,15092371,Western Equatoria,first projection,2026-12-01,2027-03-31,all,1062350,1.0
+Oct 2026,SSD,15092371,Western Equatoria,first projection,2026-12-01,2027-03-31,3+,144368,0.13
+Oct 2026,SSD,15092371,Western Equatoria,first projection,2026-12-01,2027-03-31,1,507398,0.48
+Oct 2026,SSD,15092371,Western Equatoria,first projection,2026-12-01,2027-03-31,2,410585,0.39
+Oct 2026,SSD,15092371,Western Equatoria,first projection,2026-12-01,2027-03-31,3,131462,0.12
+Oct 2026,SSD,15092371,Western Equatoria,first projection,2026-12-01,2027-03-31,4,12906,0.01
+Oct 2026,SSD,15092371,Western Equatoria,first projection,2026-12-01,2027-03-31,5,0,0.0
+Oct 2026,SSD,15092371,Western Equatoria,second projection,2027-04-01,2027-07-31,all,1062350,1.0
+Oct 2026,SSD,15092371,Western Equatoria,second projection,2027-04-01,2027-07-31,3+,281530,0.26
+Oct 2026,SSD,15092371,Western Equatoria,second projection,2027-04-01,2027-07-31,1,351684,0.33
+Oct 2026,SSD,15092371,Western Equatoria,second projection,2027-04-01,2027-07-31,2,429139,0.4
+Oct 2026,SSD,15092371,Western Equatoria,second projection,2027-04-01,2027-07-31,3,224991,0.21
+Oct 2026,SSD,15092371,Western Equatoria,second projection,2027-04-01,2027-07-31,4,56539,0.05
+Oct 2026,SSD,15092371,Western Equatoria,second projection,2027-04-01,2027-07-31,5,0,0.0
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,current,2026-09-01,2026-11-30,all,1248721,1.0
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,current,2026-09-01,2026-11-30,3+,746609,0.6
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,current,2026-09-01,2026-11-30,1,135242,0.11
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,current,2026-09-01,2026-11-30,2,366871,0.29
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,current,2026-09-01,2026-11-30,3,523061,0.42
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,current,2026-09-01,2026-11-30,4,223548,0.18
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,current,2026-09-01,2026-11-30,5,0,0.0
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,first projection,2026-12-01,2027-03-31,all,1248721,1.0
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,first projection,2026-12-01,2027-03-31,3+,660600,0.53
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,first projection,2026-12-01,2027-03-31,1,168922,0.14
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,first projection,2026-12-01,2027-03-31,2,419200,0.34
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,first projection,2026-12-01,2027-03-31,3,458064,0.37
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,first projection,2026-12-01,2027-03-31,4,202536,0.16
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,first projection,2026-12-01,2027-03-31,5,0,0.0
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,second projection,2027-04-01,2027-07-31,all,1248721,1.0
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,second projection,2027-04-01,2027-07-31,3+,803239,0.64
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,second projection,2027-04-01,2027-07-31,1,67621,0.05
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,second projection,2027-04-01,2027-07-31,2,377862,0.3
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,second projection,2027-04-01,2027-07-31,3,512070,0.41
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,second projection,2027-04-01,2027-07-31,4,291169,0.23
+Oct 2026,SSD,15092371,Northern Bahr el Ghazal,second projection,2027-04-01,2027-07-31,5,0,0.0
+Oct 2026,SSD,15092371,Warrap,current,2026-09-01,2026-11-30,all,1471498,1.0
+Oct 2026,SSD,15092371,Warrap,current,2026-09-01,2026-11-30,3+,697611,0.48
+Oct 2026,SSD,15092371,Warrap,current,2026-09-01,2026-11-30,1,282772,0.19
+Oct 2026,SSD,15092371,Warrap,current,2026-09-01,2026-11-30,2,491114,0.33
+Oct 2026,SSD,15092371,Warrap,current,2026-09-01,2026-11-30,3,513439,0.35
+Oct 2026,SSD,15092371,Warrap,current,2026-09-01,2026-11-30,4,184172,0.13
+Oct 2026,SSD,15092371,Warrap,current,2026-09-01,2026-11-30,5,0,0.0
+Oct 2026,SSD,15092371,Warrap,first projection,2026-12-01,2027-03-31,all,1471498,1.0
+Oct 2026,SSD,15092371,Warrap,first projection,2026-12-01,2027-03-31,3+,787385,0.53
+Oct 2026,SSD,15092371,Warrap,first projection,2026-12-01,2027-03-31,1,215846,0.15
+Oct 2026,SSD,15092371,Warrap,first projection,2026-12-01,2027-03-31,2,468264,0.32
+Oct 2026,SSD,15092371,Warrap,first projection,2026-12-01,2027-03-31,3,534518,0.36
+Oct 2026,SSD,15092371,Warrap,first projection,2026-12-01,2027-03-31,4,252867,0.17
+Oct 2026,SSD,15092371,Warrap,first projection,2026-12-01,2027-03-31,5,0,0.0
+Oct 2026,SSD,15092371,Warrap,second projection,2027-04-01,2027-07-31,all,1471498,1.0
+Oct 2026,SSD,15092371,Warrap,second projection,2027-04-01,2027-07-31,3+,934537,0.63
+Oct 2026,SSD,15092371,Warrap,second projection,2027-04-01,2027-07-31,1,142273,0.1
+Oct 2026,SSD,15092371,Warrap,second projection,2027-04-01,2027-07-31,2,394691,0.27
+Oct 2026,SSD,15092371,Warrap,second projection,2027-04-01,2027-07-31,3,608093,0.41
+Oct 2026,SSD,15092371,Warrap,second projection,2027-04-01,2027-07-31,4,326444,0.22
+Oct 2026,SSD,15092371,Warrap,second projection,2027-04-01,2027-07-31,5,0,0.0
+Oct 2026,SSD,15092371,Lakes,current,2026-09-01,2026-11-30,all,1331000,1.0
+Oct 2026,SSD,15092371,Lakes,current,2026-09-01,2026-11-30,3+,601614,0.45
+Oct 2026,SSD,15092371,Lakes,current,2026-09-01,2026-11-30,1,264489,0.2
+Oct 2026,SSD,15092371,Lakes,current,2026-09-01,2026-11-30,2,464894,0.35
+Oct 2026,SSD,15092371,Lakes,current,2026-09-01,2026-11-30,3,475981,0.36
+Oct 2026,SSD,15092371,Lakes,current,2026-09-01,2026-11-30,4,125633,0.09
+Oct 2026,SSD,15092371,Lakes,current,2026-09-01,2026-11-30,5,0,0.0
+Oct 2026,SSD,15092371,Lakes,first projection,2026-12-01,2027-03-31,all,1331000,1.0
+Oct 2026,SSD,15092371,Lakes,first projection,2026-12-01,2027-03-31,3+,691863,0.52
+Oct 2026,SSD,15092371,Lakes,first projection,2026-12-01,2027-03-31,1,215396,0.16
+Oct 2026,SSD,15092371,Lakes,first projection,2026-12-01,2027-03-31,2,423744,0.32
+Oct 2026,SSD,15092371,Lakes,first projection,2026-12-01,2027-03-31,3,514497,0.39
+Oct 2026,SSD,15092371,Lakes,first projection,2026-12-01,2027-03-31,4,177366,0.13
+Oct 2026,SSD,15092371,Lakes,first projection,2026-12-01,2027-03-31,5,0,0.0
+Oct 2026,SSD,15092371,Lakes,second projection,2027-04-01,2027-07-31,all,1331000,1.0
+Oct 2026,SSD,15092371,Lakes,second projection,2027-04-01,2027-07-31,3+,830983,0.62
+Oct 2026,SSD,15092371,Lakes,second projection,2027-04-01,2027-07-31,1,143953,0.11
+Oct 2026,SSD,15092371,Lakes,second projection,2027-04-01,2027-07-31,2,356066,0.27
+Oct 2026,SSD,15092371,Lakes,second projection,2027-04-01,2027-07-31,3,562704,0.42
+Oct 2026,SSD,15092371,Lakes,second projection,2027-04-01,2027-07-31,4,268279,0.2
+Oct 2026,SSD,15092371,Lakes,second projection,2027-04-01,2027-07-31,5,0,0.0
+Oct 2026,SSD,15092371,Eastern Equatoria,current,2026-09-01,2026-11-30,all,1285595,1.0
+Oct 2026,SSD,15092371,Eastern Equatoria,current,2026-09-01,2026-11-30,3+,527233,0.41
+Oct 2026,SSD,15092371,Eastern Equatoria,current,2026-09-01,2026-11-30,1,323831,0.25
+Oct 2026,SSD,15092371,Eastern Equatoria,current,2026-09-01,2026-11-30,2,434530,0.34
+Oct 2026,SSD,15092371,Eastern Equatoria,current,2026-09-01,2026-11-30,3,386665,0.3
+Oct 2026,SSD,15092371,Eastern Equatoria,current,2026-09-01,2026-11-30,4,140568,0.11
+Oct 2026,SSD,15092371,Eastern Equatoria,current,2026-09-01,2026-11-30,5,0,0.0
+Oct 2026,SSD,15092371,Eastern Equatoria,first projection,2026-12-01,2027-03-31,all,1285595,1.0
+Oct 2026,SSD,15092371,Eastern Equatoria,first projection,2026-12-01,2027-03-31,3+,563696,0.44
+Oct 2026,SSD,15092371,Eastern Equatoria,first projection,2026-12-01,2027-03-31,1,299957,0.23
+Oct 2026,SSD,15092371,Eastern Equatoria,first projection,2026-12-01,2027-03-31,2,421941,0.33
+Oct 2026,SSD,15092371,Eastern Equatoria,first projection,2026-12-01,2027-03-31,3,374688,0.29
+Oct 2026,SSD,15092371,Eastern Equatoria,first projection,2026-12-01,2027-03-31,4,189008,0.15
+Oct 2026,SSD,15092371,Eastern Equatoria,first projection,2026-12-01,2027-03-31,5,0,0.0
+Oct 2026,SSD,15092371,Eastern Equatoria,second projection,2027-04-01,2027-07-31,all,1285595,1.0
+Oct 2026,SSD,15092371,Eastern Equatoria,second projection,2027-04-01,2027-07-31,3+,614800,0.47
+Oct 2026,SSD,15092371,Eastern Equatoria,second projection,2027-04-01,2027-07-31,1,275599,0.21
+Oct 2026,SSD,15092371,Eastern Equatoria,second projection,2027-04-01,2027-07-31,2,395196,0.31
+Oct 2026,SSD,15092371,Eastern Equatoria,second projection,2027-04-01,2027-07-31,3,416188,0.32
+Oct 2026,SSD,15092371,Eastern Equatoria,second projection,2027-04-01,2027-07-31,4,198612,0.15
+Oct 2026,SSD,15092371,Eastern Equatoria,second projection,2027-04-01,2027-07-31,5,0,0.0
+Oct 2026,SSD,15092371,Central Equatoria,current,2026-09-01,2026-11-30,all,1854291,1.0
+Oct 2026,SSD,15092371,Central Equatoria,current,2026-09-01,2026-11-30,3+,763617,0.42
+Oct 2026,SSD,15092371,Central Equatoria,current,2026-09-01,2026-11-30,1,371748,0.2
+Oct 2026,SSD,15092371,Central Equatoria,current,2026-09-01,2026-11-30,2,718927,0.39
+Oct 2026,SSD,15092371,Central Equatoria,current,2026-09-01,2026-11-30,3,677566,0.37
+Oct 2026,SSD,15092371,Central Equatoria,current,2026-09-01,2026-11-30,4,86051,0.05
+Oct 2026,SSD,15092371,Central Equatoria,current,2026-09-01,2026-11-30,5,0,0.0
+Oct 2026,SSD,15092371,Central Equatoria,first projection,2026-12-01,2027-03-31,all,1854291,1.0
+Oct 2026,SSD,15092371,Central Equatoria,first projection,2026-12-01,2027-03-31,3+,677492,0.36
+Oct 2026,SSD,15092371,Central Equatoria,first projection,2026-12-01,2027-03-31,1,444780,0.24
+Oct 2026,SSD,15092371,Central Equatoria,first projection,2026-12-01,2027-03-31,2,732020,0.39
+Oct 2026,SSD,15092371,Central Equatoria,first projection,2026-12-01,2027-03-31,3,615036,0.33
+Oct 2026,SSD,15092371,Central Equatoria,first projection,2026-12-01,2027-03-31,4,62456,0.03
+Oct 2026,SSD,15092371,Central Equatoria,first projection,2026-12-01,2027-03-31,5,0,0.0
+Oct 2026,SSD,15092371,Central Equatoria,second projection,2027-04-01,2027-07-31,all,1854291,1.0
+Oct 2026,SSD,15092371,Central Equatoria,second projection,2027-04-01,2027-07-31,3+,899072,0.49
+Oct 2026,SSD,15092371,Central Equatoria,second projection,2027-04-01,2027-07-31,1,272253,0.15
+Oct 2026,SSD,15092371,Central Equatoria,second projection,2027-04-01,2027-07-31,2,682968,0.37
+Oct 2026,SSD,15092371,Central Equatoria,second projection,2027-04-01,2027-07-31,3,770526,0.42
+Oct 2026,SSD,15092371,Central Equatoria,second projection,2027-04-01,2027-07-31,4,128546,0.07
+Oct 2026,SSD,15092371,Central Equatoria,second projection,2027-04-01,2027-07-31,5,0,0.0
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,current,2026-09-01,2026-11-30,all,792940,1.0
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,current,2026-09-01,2026-11-30,3+,258598,0.32
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,current,2026-09-01,2026-11-30,1,270690,0.34
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,current,2026-09-01,2026-11-30,2,263654,0.33
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,current,2026-09-01,2026-11-30,3,224006,0.28
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,current,2026-09-01,2026-11-30,4,34592,0.04
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,current,2026-09-01,2026-11-30,5,0,0.0
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,first projection,2026-12-01,2027-03-31,all,792940,1.0
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,first projection,2026-12-01,2027-03-31,3+,218951,0.27
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,first projection,2026-12-01,2027-03-31,1,310337,0.39
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,first projection,2026-12-01,2027-03-31,2,263654,0.33
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,first projection,2026-12-01,2027-03-31,3,184359,0.23
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,first projection,2026-12-01,2027-03-31,4,34592,0.04
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,first projection,2026-12-01,2027-03-31,5,0,0.0
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,second projection,2027-04-01,2027-07-31,all,792940,1.0
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,second projection,2027-04-01,2027-07-31,3+,337893,0.42
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,second projection,2027-04-01,2027-07-31,1,231042,0.29
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,second projection,2027-04-01,2027-07-31,2,224006,0.28
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,second projection,2027-04-01,2027-07-31,3,263654,0.33
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,second projection,2027-04-01,2027-07-31,4,74239,0.09
+Oct 2026,SSD,15092371,Western Bahr el Ghazal,second projection,2027-04-01,2027-07-31,5,0,0.0
