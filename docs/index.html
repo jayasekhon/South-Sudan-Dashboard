@@ -221,7 +221,7 @@
   
         <div class="masthead">
           <h1>South Sudan — Humanitarian Situation Monitor</h1>
-          <p>GENERATED 2026-12-28 · SOURCES: RELIEFWEB · IFRC GO · HDX · FTS · CERF · CBPF</p>
+          <p>GENERATED 2026-12-29 · SOURCES: RELIEFWEB · IFRC GO · HDX · FTS · CERF · CBPF</p>
         </div>
 
   <nav class="subnav">
@@ -241,6 +241,11 @@
           <span class="kpi-dot kpi-dot--alert"></span>
           <span class="kpi-value">5</span>
           <span class="kpi-label">Highest IPC phase</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-dot kpi-dot--warn"></span>
+          <span class="kpi-value">2,417,884</span>
+          <span class="kpi-label">Displaced (latest)</span>
         </div>
         <div class="kpi">
           <span class="kpi-dot kpi-dot--ok"></span>
@@ -268,7 +273,7 @@
       <div class="grid grid--narrow">
     <article class="card">
       <header><h2>Humanitarian situation reports</h2><span class="tag">ReliefWeb</span></header>
-      <ul class="feed"><li><span class="feed-date">2026-12-28</span><a href="https://reliefweb.int/node/4244599" target="_blank" rel="noopener">MSF halts all activities in Pieri, Jonglei state, due to insecurity and threat of clashes</a></li><li><span class="feed-date">2026-12-28</span><a href="https://reliefweb.int/node/4244564" target="_blank" rel="noopener">Nearly US$1 million in new funding to strengthen protection for 16,100 refugees and host community members in Uganda</a></li><li><span class="feed-date">2026-12-27</span><a href="https://reliefweb.int/node/4244447" target="_blank" rel="noopener">UNHCR Sudan Flash Update #3 – Blue Nile State</a></li><li><span class="feed-date">2026-12-25</span><a href="https://reliefweb.int/node/4244428" target="_blank" rel="noopener">South Sudan: Public Health Situation Analysis (PHSA) (22 December 2026)</a></li><li><span class="feed-date">2026-12-24</span><a href="https://reliefweb.int/node/4244419" target="_blank" rel="noopener">South Sudan Humanitarian Update (as of 22 December 2026)</a></li><li><span class="feed-date">2026-12-24</span><a href="https://reliefweb.int/node/4244417" target="_blank" rel="noopener">Sudan Emergency: Population movements from Sudan (21 December 2026)</a></li><li><span class="feed-date">2026-12-23</span><a href="https://reliefweb.int/node/4244207" target="_blank" rel="noopener">Joint Education Needs Assessment (JENA) November 2026 | South Sudan</a></li><li><span class="feed-date">2026-12-23</span><a href="https://reliefweb.int/node/4244206" target="_blank" rel="noopener">Joint Education Needs Assessment, South Sudan, December 2026</a></li></ul>
+      <ul class="feed"><li><span class="feed-date">2026-12-29</span><a href="https://reliefweb.int/node/4244693" target="_blank" rel="noopener">Acute Food Insecurity in 2026: Global trends, shifts, and key drivers</a></li><li><span class="feed-date">2026-12-29</span><a href="https://reliefweb.int/node/4244677" target="_blank" rel="noopener">WFP South Sudan Weekly Market Monitor (30 November–6 December 2026)</a></li><li><span class="feed-date">2026-12-29</span><a href="https://reliefweb.int/node/4244666" target="_blank" rel="noopener">UNHCR South Sudan: Refugees and Asylum-seekers - Persons with Specific Needs (November 2026)</a></li><li><span class="feed-date">2026-12-29</span><a href="https://reliefweb.int/node/4244665" target="_blank" rel="noopener">UNHCR South Sudan - New Arrivals Population Tracking - Sudan Situation</a></li><li><span class="feed-date">2026-12-29</span><a href="https://reliefweb.int/node/4244664" target="_blank" rel="noopener">South Sudan - Refugees, Returnees and IDP Map - 30 November 2026</a></li><li><span class="feed-date">2026-12-29</span><a href="https://reliefweb.int/node/4244660" target="_blank" rel="noopener">South Sudan - Refugee Population in Wedwil - 30 November 2026</a></li><li><span class="feed-date">2026-12-29</span><a href="https://reliefweb.int/node/4244659" target="_blank" rel="noopener">South Sudan - Refugee Population - Jamjang - 30 November 2026</a></li><li><span class="feed-date">2026-12-29</span><a href="https://reliefweb.int/node/4244658" target="_blank" rel="noopener">UNHCR RBWCA - Democratic Republic of the Congo Refugees Situation - November 2026</a></li></ul>
       <p class="muted small">50 total record(s)</p>
     </article>
     <article class="card">
@@ -295,10 +300,10 @@
           <header><h2>Rainfall anomaly</h2><span class="tag">HDX / CHIRPS</span></header>
           <p class="muted">Could not fetch this — 403 Client Error: Forbidden for url: https://data.humdata.org/api/3/action/datastore_search?resource_id=3c1cd950-67ad-4e65-b0ef-2a80563e99aa&limit=32000&offset=0</p>
         </article>
-    <article class="card">
-      <header><h2>Displacement</h2><span class="tag">HDX / IOM DTM</span></header>
-      <div class="chart-wrap"><canvas id="chart_2"></canvas></div>
-    </article>
+            <article class="card">
+              <header><h2>Displacement</h2><span class="tag">HDX / IOM DTM</span></header>
+              <div class="chart-wrap"><canvas id="chart_2"></canvas></div>
+            </article>
             <article class="card">
               <header><h2>Food prices</h2><span class="tag">HDX / WFP VAM</span></header>
               <div class="chart-wrap"><canvas id="chart_3"></canvas></div>
@@ -681,10 +686,10 @@
         new Chart(document.getElementById('chart_2'), {
           type: 'line',
           data: {
-            labels: ["2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30", "2026-09-30"],
+            labels: ["2018-03-30", "2018-06-30", "2018-12-31", "2019-03-30", "2019-03-31", "2019-06-30", "2019-11-30", "2020-03-30", "2020-09-30", "2020-12-31", "2021-04-30", "2021-05-30", "2021-06-30", "2021-07-30", "2021-08-31", "2021-09-30", "2021-10-31", "2021-11-30", "2021-12-01", "2022-08-31", "2023-04-30", "2024-09-30", "2025-02-28", "2026-09-30"],
             datasets: [{
-              label: "id",
-              data: [42878, 28192, 88705, 114252, 43717, 112620, 97950, 114362, 36964, 18158, 109839, 1138, 27315, 50168, 68979, 71321, 66106, 117802, 117258, 118455, 3617, 100346, 50850, 19550],
+              label: "People displaced (thousands)",
+              data: [1100.6, 843.2, 1749.5, 1420.2, 1420.2, 1869.3, 1665.8, 1600.3, 1615.8, 1711.0, 960.6, 970.2, 975.0, 980.5, 982.8, 5020.4, 990.6, 992.6, 4459.3, 2257.7, 2027.3, 1844.9, 1992.5, 2417.9],
               borderColor: '#1F6F5C',
               backgroundColor: "rgba(31,111,92,0.12)",
               fill: true,
